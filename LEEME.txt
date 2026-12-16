@@ -1,0 +1,28 @@
+D'MODA ACCESORIOS — SITIO WEB COMPLETO
+
+ESTRUCTURA DE ARCHIVOS
+- index.html: página de inicio con presentación de la marca, líneas principales, muestra destacada y cómo comprar.
+- catalogo.html: catálogo interactivo completo con las 90 fotografías reales organizadas por categoría, buscador por referencia y vista ampliada (lightbox).
+- nosotros.html: historia, propuesta artesanal y pilares de D'Moda Accesorios.
+- contacto.html: canales de atención directa, generador de consulta hacia WhatsApp y mapa de ubicación en Cartagena.
+- assets/logo.webp: logotipo original de D'Moda Accesorios.
+- assets/css/styles.css: hoja de estilos principal con identidad negro y dorado.
+- assets/js/catalogo-data.js: inventario visual estructurado de las 90 referencias del catálogo.
+- assets/js/app.js: lógica de filtrado, búsqueda, lightbox, menú móvil y contacto por WhatsApp.
+- assets/catalogo/recordatorios-personalizados/: 56 fotografías (Ref. 01 – Ref. 56).
+- assets/catalogo/recordatorios-dulceros/: 14 fotografías (Ref. 57 – Ref. 70).
+- assets/catalogo/accesorios-dama-caballeros-ninos/: 20 fotografías (Ref. 71 – Ref. 90).
+
+CÓMO ABRIR EN TU COMPUTADOR
+1. Extrae este archivo ZIP en una carpeta.
+2. Abre index.html con doble clic en tu navegador web.
+
+CÓMO PUBLICAR GRATIS EN GITHUB PAGES
+1. Crea un repositorio en GitHub.
+2. Sube todos los archivos y la carpeta assets completa respetando la estructura.
+3. Ve a Settings > Pages, elige Deploy from a branch y selecciona main / root.
+4. Guarda los cambios y espera unos minutos a que se genere la URL pública.
+
+NOTAS
+- Todas las fotografías del sitio corresponden a las piezas reales proporcionadas por D'Moda Accesorios.
+- No se incluyen precios ni inventario automático: cada pieza se consulta y coordina directamente sobre encargo vía WhatsApp (314 821 7774).
